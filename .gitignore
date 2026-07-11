@@ -1,0 +1,5 @@
+﻿data/
+outputs/merged_trades_sentiment.csv
+outputs/account_daily_aggregates.csv
+__pycache__/
+*.pyc
